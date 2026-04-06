@@ -21,6 +21,10 @@ When a request hits your configured CDN host:
 
 That means users consume files from your branded domain, while storage stays in Vercel Blob.
 
+## Deploy
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/FlovereX-Studios/floverex-cdn-starter&project-name=my-cdn&repository-name=my-cdn)
+
 ## Quick start
 
 1. Clone or fork this repo

@@ -11,7 +11,7 @@ Deploy your own branded CDN endpoint on Vercel using Vercel Blob + Next.js proxy
 
 ## How domain proxying works
 
-Yes — this starter proxies through your CDN domain (for example `cdn.floverex.dev`).
+Yes - this starter proxies through your CDN domain (for example `cdn.floverex.dev`).
 
 When a request hits your configured CDN host:
 
@@ -40,7 +40,7 @@ That means users consume files from your branded domain, while storage stays in 
 ### 1. Clone and run locally
 
 ```bash
-git clone https://github.com/YOUR_OWNER/YOUR_REPO.git
+git clone https://github.com/FlovereX-Studios/floverex-cdn-starter.git
 cd cdn-starter
 npm install
 npm run dev
